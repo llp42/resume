@@ -11,8 +11,9 @@
 	{2026 -- Present}
 	{
 		\begin{cvitems}
-			\item Maintain \textbf{re-mach}, a Mach microkernel reimplemented from scratch in \textbf{Rust}, targeting compatibility with \textbf{GNU Mach}.
+			\item Maintain \textbf{re-mach}, a Mach microkernel reimplemented from scratch in \textbf{no\_std Rust}, carrying two decades of GNU Mach experience in C into a memory-safe design that targets compatibility with \textbf{GNU Mach}.
 			\item Implemented the core kernel (\textbf{IPC, threads, tasks, virtual memory, and scheduling}), now passing the basic \textbf{GNU Mach} test suite under \textbf{Multiboot2}.
+			\item Works under kernel constraints, with no standard library or runtime, managing memory and hardware state directly through \textbf{x86\_64 page tables} and interrupts.
 		\end{cvitems}
 	}
 
@@ -35,7 +36,7 @@
 	{2005 -- Present}
 	{
 		\begin{cvitems}
-			\item Contributing to the \textbf{GNU Mach} microkernel since 2005, mostly bug fixes and code cleanliness improvements across the kernel.
+			\item Contributing in \textbf{C} to the \textbf{GNU Mach} microkernel since 2005, mostly bug fixes and code cleanliness improvements across the kernel.
 			\item Deep familiarity with Mach's IPC, VM, and task internals grounds the compatibility surface targeted by \textbf{re-mach}.
 		\end{cvitems}
 	}
